@@ -1,0 +1,186 @@
+Dashboards
+🧍‍♀ Public Dashboard (Citizens + Volunteers + Fishermen)
+
+Sections:
+
+Report Waste
+
+Upload image card (drag & drop)
+
+Dropdown for waste type (plastic, fishing nets, glass, metal)
+
+Mock map for location pin (geotag placeholder)
+
+“Submit Report” → Confetti animation + “+10 Green Credits”
+
+Report Floating Waste
+
+Map with animated ripples on pins
+
+Option to add marine debris description
+
+Category tags (Fishing Nets / Floating Plastics / Oil Patch)
+
+Join Cleanup Drives
+
+Event cards with wave hover animation
+
+Button: “Join” → adds to “My Drives”
+
+My Reports
+
+Data Table: Image | Type | Status | Location | Credits Earned
+
+Animated status tags (Pending → Collected → Recycled)
+
+My Impact
+
+Animated progress ring for total contribution
+
+Counter: Waste collected, Events joined, CO₂ saved
+
+Graph (Recharts): Monthly contribution trend
+
+Leaderboard
+
+“Top Ocean Protectors” animated ranking board with avatars & trophies
+
+Filter by month or region
+
+EcoWallet
+
+Circular credit gauge
+
+Table of transactions (Earned / Redeemed / Donated)
+
+“Redeem” button → mock coupon modal with particle burst animation
+
+🚛 Collector Dashboard
+
+Map with reported waste pins (pulsing)
+
+Filter dropdowns (type, urgency, date)
+
+“Route Optimization” mock section with animated line path on map
+
+Pickup log table with switch for “Collected / Pending”
+
+Waste summary chart (pie chart for materials)
+
+“Performance Overview” line chart with smooth animation
+
+🏭 Recycler / Manufacturer Dashboard
+
+Waste inventory grid
+
+AI Suggestions box:
+Example: “Plastic bottles → Recycled fabric fiber”
+Animation: Text typing effect
+
+“Request Waste” modal (animated sliding modal)
+
+Production Tracker (animated bar chart for product output)
+
+Blockchain mock log with scrolling effect
+
+“Recycling Progress” gauge chart
+
+🛍 Buyer / Company Dashboard
+
+Marketplace grid (animated cards with hover tilt)
+
+Product filters: Type / Impact / Price
+
+Product card shows: Image, “Impact Level 🌱”, “Buy” button
+
+Impact Meter: Circular gauge
+
+“My Orders” table (mock data)
+
+CO₂ Offset modal (“Donate Credits”)
+
+🧑‍💼 Admin Dashboard
+
+Overview cards: Total Waste, Collected, Recycled, Users, CO₂ Offset
+
+Waste Verification Queue (approve/reject toggle with smooth transition)
+
+User Management Table (ban/promote)
+
+Early Warning Map (mock forecast data)
+
+Forecast Chart (animated line chart using LSTM/ARIMA placeholder)
+
+Reward Analytics (bar chart for top reporters)
+
+EcoWallet Distribution Pie Chart
+
+🌍 Impact Analytics Page
+
+Map visualization of waste collection density (blue heat zones)
+
+Animated counters and metric bars
+
+Line chart of waste over time
+
+“Top Recycled Materials” bar graph
+
+Scroll-triggered fade-in animations
+
+🏆 Gamification & Rewards Page
+
+Leaderboard grid with animated ranks
+
+“Earn Badges” section: icons with glowing borders (locked/unlocked state)
+
+“Redeem Coupons” modal with eco-brand examples (mock)
+
+Progress bar: “Next milestone: +100 Green Credits”
+
+💰 EcoWallet Page
+
+Animated credit gauge
+
+Transaction timeline (sliding cards)
+
+“Convert to Tokens / Donate / Redeem” buttons with transitions
+
+🛒 Marketplace Page
+
+Product grid with hover zoom
+
+“Made from” badge (e.g., “Recycled from Ocean Plastic”)
+
+Filters + Sorting bar
+
+Smooth product card pop animations
+
+ℹ About Page
+
+Mission section with flowing background animation
+
+Team grid (hover reveal bios)
+
+NGO & Partner logos with floating motion
+
+CTA: “Join the OceanReborn Mission”
+
+🧠 AI/ML Placeholder Features
+
+(Frontend only, mock outputs with animation)
+
+Waste Detection Card → “Detected: Plastic Bottles ♻”
+
+Recycling Suggestion Panel → “Suggested: Fabric Fiber”
+
+Waste Surge Prediction → “Warning: High accumulation near Bay of Bengal (next week)”
+
+⚙ Functional Notes
+
+Use mock JSON files for all data (/data/users.json, /data/reports.json, etc.)
+
+Add toast notifications for every success action
+
+Ensure full mobile responsiveness (cards stack, charts resize)
+
+Animate all chart transitions smoothly
